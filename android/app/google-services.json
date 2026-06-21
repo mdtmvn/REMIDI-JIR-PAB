@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "303551047640",
+    "project_id": "remedijir-fix",
+    "storage_bucket": "remedijir-fix.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:303551047640:android:a1dd9b67654012a66b34ad",
+        "android_client_info": {
+          "package_name": "com.example.remedijir"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCLpndA1Fv7uDk0x-YNBk9WLd9FzKstbuY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
